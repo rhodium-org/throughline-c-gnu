@@ -9,6 +9,23 @@ This repository holds no code. It is a directory of small YAML items with perman
 UIDs, validated by `tl check`. Consumers import it under a namespace and reference
 its rules as `cgnu:SR-0001`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a rule:** find its section (`attrs.source_ref`) in [GNU Coding
+  Standards](https://www.gnu.org/prep/standards/standards.html).
+- **Sharing your copy:** the rule text comes from the GNU Coding Standards, and the GNU
+  Free Documentation License 1.3 applies to it. See [NOTICE](NOTICE).
+
 ## GNU C style — one of two orthogonal C conventions
 
 This source captures the **GNU** C convention: braces on their own line indented two
